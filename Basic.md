@@ -95,7 +95,19 @@ try:
 except ValueError:
     print("cannot")
 ```
+ 
+### strings 
 
+You can assign a multiline string to a variable by using three quotes:
+Example
+
+```
+a = """Lorem ipsum dolor sit amet,
+consectetur adipiscing elit,
+sed do eiusmod tempor incididunt
+ut labore et dolore magna aliqua."""
+print(a) 
+```
 
 ## list vs array!
 
@@ -166,3 +178,10 @@ Here are some basic argument specifiers you should know:
 
 * %x/%X - Integers in hex representation (lowercase/uppercase)
 
+## Random
+
+```
+import random
+
+print(random.randrange(1, 10))
+```
