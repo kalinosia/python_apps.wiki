@@ -63,3 +63,13 @@ Output:
 Python is fantastic
 awesome
 ```
+
+## Negative Indexing
+
+```
+b = "Hello, World!"
+print(b[-5:-2])
+```
+
+Output: 
+`orl`
