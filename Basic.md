@@ -1,4 +1,15 @@
+## data types
+● Int
+● Float
+● Strings
 
+Int to string `int(some_string)`
+
+...
+
+## list vs array!
+
+.... !!!!!
 
 
 ## Basic Operators
