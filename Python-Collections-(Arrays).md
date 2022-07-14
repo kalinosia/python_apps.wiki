@@ -217,4 +217,76 @@ index() | Searches the tuple for a specified value and returns the position of w
 
 # SET
 
+Sets are used to store multiple items in a single variable.
+
+
+A set is a collection which is unordered, unchangeable*, and unindexed.
+
+* Note: Set items are unchangeable, but you can remove items and add new items.
+
+Sets are written with curly brackets.
+
+Unordered means that the items in a set do not have a defined order.
+
+Set items can appear in a different order every time you use them, and cannot be referred to by index or key.
+
+Sets cannot have two items with the same value.
+
+---
+
+Add an item to a set, using the add() method:
+```
+thisset = {"apple", "banana", "cherry"}
+
+thisset.add("orange")
+
+print(thisset) 
+```
+
+The object in the update() method does not have to be a set, it can be any iterable object (tuples, lists, dictionaries etc.).
+```
+thisset = {"apple", "banana", "cherry"}
+mylist = ["kiwi", "orange"]
+
+thisset.update(mylist)
+
+print(thisset) 
+
+```
+
+
+Remove "banana" by using the remove() method:
+
+```\thisset = {"apple", "banana", "cherry"}
+
+thisset.remove("banana")
+
+print(thisset) 
+```
+
+> Note: If the item to remove does not exist, remove() will raise an error.
+
+Remove "banana" by using the discard() method:
+```
+thisset = {"apple", "banana", "cherry"}
+
+thisset.discard("banana")
+
+print(thisset) 
+```
+> Note: If the item to remove does not exist, discard() will NOT raise an error.
+
+_You can also use the pop() method to remove an item, but this method will remove the last item. Remember that sets are unordered, so you will not know what item that gets removed._
+
+The union() method returns a new set with all items from both sets:
+```
+set1 = {"a", "b" , "c"}
+set2 = {1, 2, 3}
+
+set3 = set1.union(set2)
+print(set3) 
+```
+
+The update() method inserts the items in set2 into set1:
+
 # DICTIONARY
