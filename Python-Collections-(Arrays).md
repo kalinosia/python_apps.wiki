@@ -144,6 +144,76 @@ When we say that tuples are ordered, it means that the items have a defined orde
 
 Tuples are unchangeable, meaning that we cannot change, add or remove items after the tuple has been created.
 
+---
+
+One item tuple, remember the comma:
+`thistuple = ("apple",)`
+
+A tuple can contain different data types:
+`tuple1 = ("abc", 34, True, 40, "male")`
+
+Using the tuple() method to make a tuple:
+`thistuple = tuple(("apple", "banana", "cherry")) # note the double round-brackets`
+
+Convert the tuple into a list to be able to change it:
+```
+x = ("apple", "banana", "cherry")
+y = list(x)
+y[1] = "kiwi"
+x = tuple(y)
+
+print(x) 
+```
+
+**Add tuple to a tuple**!!!
+```
+thistuple = ("apple", "banana", "cherry")
+y = ("orange",)
+thistuple += y
+
+print(thistuple)
+```
+
+> The del keyword can delete the tuple completely
+ 
+Unpacking a tuple:
+```
+fruits = ("apple", "banana", "cherry")
+
+(green, yellow, red) = fruits
+
+print(green)
+print(yellow)
+print(red)
+```
+
+##### Using Asterisk*
+
+If the number of variables is less than the number of values, you can add an * to the variable name and the values will be assigned to the variable as a list:
+```
+fruits = ("apple", "banana", "cherry", "strawberry", "raspberry")
+
+(green, yellow, *red) = fruits  # (green, *yellow, red) = fruits
+
+print(green)
+print(yellow)
+print(red)
+```
+
+<html><body>
+<!--StartFragment-->
+
+Method | Description
+-- | --
+count() | Returns the number of times a specified value occurs in a tuple
+index() | Searches the tuple for a specified value and returns the position of where it was found
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+
 
 # SET
 
