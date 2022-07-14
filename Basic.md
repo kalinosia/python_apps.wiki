@@ -109,6 +109,115 @@ ut labore et dolore magna aliqua."""
 print(a) 
 ```
 
+#### Python - Modify Strings
+
+```
+a = "Hello, World!"
+print(a.upper())
+```
+
+The strip() method removes any whitespace from the beginning or the end:
+```
+a = " Hello, World! "
+print(a.strip()) # returns "Hello, World!" 
+```
+
+The replace() method replaces a string with another string:
+```
+a = "Hello, World!"
+print(a.replace("H", "J"))
+```
+
+The split() method splits the string into substrings if it finds instances of the separator:
+```
+a = "Hello, World!"
+print(a.split(",")) # returns ['Hello', ' World!'] 
+```
+
+**NOT**
+`txt = "My name is John, I am " + 36`!
+
+Use the format() method to insert numbers into strings:
+```
+age = 36
+txt = "My name is John, and I am {}"
+print(txt.format(age))
+```
+
+
+
+
+
+
+
+## Escape Characters
+<html><body>
+<!--StartFragment-->
+<p>Other escape characters used in Python:</p>
+
+
+
+Code | Result 
+
+
+<table class="ws-table-all notranslate">
+<tbody><tr>
+  <th width="25%">Code</th>
+  <th>Result</th>
+  <th style="width:10%">Try it</th>
+</tr>
+<tr>
+  <td>\'</td>
+  <td>Single Quote</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_string_escape2">Try it »</a></td>
+</tr>
+<tr>
+  <td>\\</td>
+  <td>Backslash</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_string_backslash">Try it »</a></td>
+</tr>
+<tr>
+  <td>\n</td>
+  <td>New Line</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_string_newline">Try it »</a></td>
+</tr>
+<tr>
+  <td>\r</td>
+  <td>Carriage Return</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_string_r">Try it »</a></td>
+</tr>
+<tr>
+  <td>\t</td>
+  <td>Tab</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_string_t">Try it »</a></td>
+</tr>
+<tr>
+  <td>\b</td>
+  <td>Backspace</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_string_b">Try it »</a></td>
+</tr>
+<tr>
+  <td>\f</td>
+  <td>Form Feed</td>
+<td></td>
+</tr>
+<tr>
+  <td>\ooo</td>
+  <td>Octal value</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_string_octal">Try it »</a></td>
+</tr>
+<tr>
+  <td>\xhh</td>
+  <td>Hex value</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_string_hex">Try it »</a></td>
+</tr>
+</tbody></table>
+
+<!--EndFragment-->
+</body>
+</html>
+
+
 ## list vs array!
 
 .... !!!!!
