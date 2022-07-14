@@ -424,3 +424,77 @@ mydict = dict(thisdict)
 
 for x, y in thisdict.items():
   print(x, y) 
+```
+
+
+Create a dictionary that contain three dictionaries:
+```
+myfamily = {
+  "child1" : {
+    "name" : "Emil",
+    "year" : 2004
+  },
+  "child2" : {
+    "name" : "Tobias",
+    "year" : 2007
+  },
+  "child3" : {
+    "name" : "Linus",
+    "year" : 2011
+  }
+} 
+```
+
+Create three dictionaries, then create one dictionary that will contain the other three dictionaries:
+```
+child1 = {
+  "name" : "Emil",
+  "year" : 2004
+}
+child2 = {
+  "name" : "Tobias",
+  "year" : 2007
+}
+child3 = {
+  "name" : "Linus",
+  "year" : 2011
+}
+
+myfamily = {
+  "child1" : child1,
+  "child2" : child2,
+  "child3" : child3
+} 
+```
+
+<html><body>
+<!--StartFragment-->
+
+Method | Description
+-- | --
+clear() | Removes all the elements from the dictionary
+copy() | Returns a copy of the dictionary
+fromkeys() | Returns a dictionary with the specified keys and value
+get() | Returns the value of the specified key
+items() | Returns a list containing a tuple for each key value pair
+keys() | Returns a list containing the dictionary's keys
+pop() | Removes the element with the specified key
+popitem() | Removes the last    inserted key-value pair
+setdefault() | Returns the value of the specified key. If the key does not exist: insert the key, with the specified value
+update() | Updates the dictionary with the specified key-value pairs
+values() | Returns a list of all the values in the dictionary
+
+<!--EndFragment-->
+</body>
+</html>Method 	Description
+[clear()](https://www.w3schools.com/python/ref_dictionary_clear.asp)	Removes all the elements from the dictionary
+[copy()](https://www.w3schools.com/python/ref_dictionary_copy.asp)	Returns a copy of the dictionary
+[fromkeys()](https://www.w3schools.com/python/ref_dictionary_fromkeys.asp)	Returns a dictionary with the specified keys and value
+[get()](https://www.w3schools.com/python/ref_dictionary_get.asp)	Returns the value of the specified key
+[items()](https://www.w3schools.com/python/ref_dictionary_items.asp)	Returns a list containing a tuple for each key value pair
+[keys()](https://www.w3schools.com/python/ref_dictionary_keys.asp)	Returns a list containing the dictionary's keys
+[pop()](https://www.w3schools.com/python/ref_dictionary_pop.asp)	Removes the element with the specified key
+[popitem()](https://www.w3schools.com/python/ref_dictionary_popitem.asp)	Removes the last inserted key-value pair
+[setdefault()](https://www.w3schools.com/python/ref_dictionary_setdefault.asp)	Returns the value of the specified key. If the key does not exist: insert the key, with the specified value
+[update()](https://www.w3schools.com/python/ref_dictionary_update.asp)	Updates the dictionary with the specified key-value pairs
+[values()](https://www.w3schools.com/python/ref_dictionary_values.asp)	Returns a list of all the values in the dictionary
