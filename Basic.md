@@ -5,7 +5,25 @@
 
 Int to string `int(some_string)`
 
+Int to float `float(some_int)`
+
+String to int `str(some_int)`
+
 ...
+
+
+Check datatype  `print(type(string))` -> `print(type(str))`
+
+
+**Check if can be change string to int:**
+```
+try:
+    int(strin)
+    print("can be")
+except ValueError:
+    print("cannot")
+```
+
 
 ## list vs array!
 
