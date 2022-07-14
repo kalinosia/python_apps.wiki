@@ -81,6 +81,7 @@ Int to float `float(some_int)`
 String to int `str(some_int)`
 
 ...
+> COMPLEX https://www.programiz.com/python-programming/methods/built-in/complex
 
 
 Check datatype  `print(type(string))` -> `print(type(str))`
