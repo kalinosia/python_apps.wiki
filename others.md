@@ -81,3 +81,9 @@ x = 200
 print(isinstance(x, int)) 
 ```
 
+
+## if else in one line
+
+```
+print("Yes") if 5 > 2 else print("No")
+```
