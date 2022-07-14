@@ -256,6 +256,366 @@ print(addednum)
 print([1,2,3] * 3)
 ```
 
+---
+---
+---
+
+<p>Python divides the operators in the following groups:</p>
+<ul>
+	<li>Arithmetic operators</li>
+	<li>Assignment operators</li>
+	<li>Comparison operators</li>
+	<li>Logical operators</li>
+	<li>Identity operators</li>
+	<li>Membership operators</li>
+	<li>Bitwise operators</li>
+</ul>
+
+<hr>
+
+<h2>Python Arithmetic Operators</h2>
+<p>Arithmetic operators are used with numeric values to perform common mathematical operations:</p>
+
+<table class="ws-table-all notranslate">
+<tbody><tr>
+<th style="width:25%">Operator</th>
+<th style="width:35%">Name</th>
+<th style="width:30%">Example</th>
+<th style="width:10%">Try it</th>
+</tr>
+<tr>
+<td>+</td>
+<td>Addition</td>
+<td>x + y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_add">Try it »</a></td>
+</tr>
+<tr>
+<td>-</td>
+<td>Subtraction</td>
+<td>x - y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_sub">Try it »</a></td>
+</tr>
+<tr>
+<td>*</td>
+<td>Multiplication</td>
+<td>x * y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_mult">Try it »</a></td>
+</tr>
+<tr>
+<td>/</td>
+<td>Division</td>
+<td>x / y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_div">Try it »</a></td>
+</tr>
+<tr>
+<td>%</td>
+<td>Modulus</td>
+<td>x % y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_mod">Try it »</a></td>
+</tr>
+  <tr>
+<td>**</td>
+<td>Exponentiation</td>
+<td>x ** y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_exp">Try it »</a></td>
+  </tr>
+<tr>
+<td>//</td>
+<td>Floor division</td>
+<td>x // y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_floordiv">Try it »</a></td>
+</tr>
+</tbody></table>
+
+<hr>
+
+<h2>Python Assignment Operators</h2>
+
+<p>Assignment operators are used to assign values to variables:</p>
+
+<table class="ws-table-all notranslate">
+<tbody><tr>
+<th style="width:25%">Operator</th>
+<th style="width:20%">Example</th>
+<th style="width:20%">Same As</th>
+<th style="width:10%">Try it</th>
+</tr>
+<tr>
+<td>=</td>
+<td>x = 5</td>
+<td>x = 5</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass1">Try it »</a></td>
+</tr>
+  <tr>
+<td>+=</td>
+<td>x += 3</td>
+<td>x = x + 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass2">Try it »</a></td>
+  </tr>
+  <tr>
+<td>-=</td>
+<td>x -= 3</td>
+<td>x = x - 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass3">Try it »</a></td>
+  </tr>
+  <tr>
+<td>*=</td>
+<td>x *= 3</td>
+<td>x = x * 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass4">Try it »</a></td>
+  </tr>
+  <tr>
+<td>/=</td>
+<td>x /= 3</td>
+<td>x = x / 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass5">Try it »</a></td>
+  </tr>
+  <tr>
+<td>%=</td>
+<td>x %= 3</td>
+<td>x = x % 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass6">Try it »</a></td>
+  </tr>
+  <tr>
+<td>//=</td>
+<td>x //= 3</td>
+<td>x = x // 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass7">Try it »</a></td>
+  </tr>
+  <tr>
+<td>**=</td>
+<td>x **= 3</td>
+<td>x = x ** 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass8">Try it »</a></td>
+  </tr>
+  <tr>
+<td>&amp;=</td>
+<td>x &amp;= 3</td>
+<td>x = x &amp; 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass9">Try it »</a></td>
+  </tr>
+  <tr>
+<td>|=</td>
+<td>x |= 3</td>
+<td>x = x | 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass10">Try it »</a></td>
+  </tr>
+<tr>
+<td>^=</td>
+<td>x ^= 3</td>
+<td>x = x ^ 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass11">Try it »</a></td>
+</tr>
+<tr>
+<td>&gt;&gt;=</td>
+<td>x &gt;&gt;= 3</td>
+<td>x = x &gt;&gt; 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass12">Try it »</a></td>
+</tr>
+<tr>
+<td>&lt;&lt;=</td>
+<td>x &lt;&lt;= 3</td>
+<td>x = x &lt;&lt; 3</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_ass13">Try it »</a></td>
+</tr>
+</tbody></table>
+
+<hr>
+<div id="midcontentadcontainer" style="overflow:auto;text-align:center">
+<!-- MidContent -->
+<!-- <p class="adtext">Advertisement</p> -->
+
+  <div id="adngin-mid_content-0"></div>
+  
+</div>
+<hr>
+
+<h2>Python Comparison Operators</h2>
+
+<p>Comparison operators are used to compare two values:</p>
+
+<table class="ws-table-all notranslate">
+<tbody><tr>
+<th style="width:25%">Operator</th>
+<th style="width:35%">Name</th>
+<th style="width:30%">Example</th>
+<th style="width:10%">Try it</th>
+</tr>
+<tr>
+<td>==</td>
+<td>Equal</td>
+<td>x == y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_compare1">Try it »</a></td>
+</tr>
+<tr>
+<td>!=</td>
+<td>Not equal</td>
+<td>x != y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_compare2">Try it »</a></td>
+</tr>
+<tr>
+<td>&gt;</td>
+<td>Greater than</td>
+<td>x &gt; y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_compare4">Try it »</a></td>
+</tr>
+<tr>
+<td>&lt;</td>
+<td>Less than</td>
+<td>x &lt; y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_compare5">Try it »</a></td>
+</tr>
+  <tr>
+<td>&gt;=</td>
+<td>Greater than or equal to</td>
+<td>x &gt;= y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_compare6">Try it »</a></td>
+  </tr>
+<tr>
+<td>&lt;=</td>
+<td>Less than or equal to</td>
+<td>x &lt;= y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_compare7">Try it »</a></td>
+</tr>
+</tbody></table>
+
+<hr>
+
+<h2>Python Logical Operators</h2>
+
+<p>Logical operators are used to combine conditional statements:</p>
+
+<table class="ws-table-all notranslate">
+<tbody><tr>
+<th style="width:25%">Operator</th>
+<th style="width:35%">Description</th>
+<th style="width:30%">Example</th>
+<th style="width:10%">Try it</th>
+</tr>
+<tr>
+<td>and&nbsp;</td>
+<td>Returns True if both statements are true</td>
+<td>x &lt; 5 and&nbsp; x &lt; 10</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_logical1">Try it »</a></td>
+</tr>
+<tr>
+<td>or</td>
+<td>Returns True if one of the statements is true</td>
+<td>x &lt; 5 or x &lt; 4</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_logical2">Try it »</a></td>
+</tr>
+<tr>
+<td>not</td>
+<td>Reverse the result, returns False if the result is true</td>
+<td>not(x &lt; 5 and x &lt; 10)</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_logical3">Try it »</a></td>
+</tr>
+</tbody></table>
+
+<hr>
+
+<h2>Python Identity Operators</h2>
+
+<p>Identity operators are used to compare the objects, not if they are equal, but if they are actually the same object, with the same memory location:</p>
+
+<table class="ws-table-all notranslate">
+<tbody><tr>
+<th style="width:25%">Operator</th>
+<th style="width:35%">Description</th>
+<th style="width:30%">Example</th>
+<th style="width:10%">Try it</th>
+</tr>
+<tr>
+<td>is&nbsp;</td>
+<td>Returns True if both variables are the same object</td>
+<td>x is y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_identity1">Try it »</a></td>
+</tr>
+<tr>
+<td>is not</td>
+<td>Returns True if both variables are not the same object</td>
+<td>x is not y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_identity2">Try it »</a></td>
+</tr>
+</tbody></table>
+
+<hr>
+
+<h2>Python Membership Operators</h2>
+
+<p>Membership operators are used to test if a sequence is presented in an object:</p>
+
+<table class="ws-table-all notranslate">
+<tbody><tr>
+<th style="width:25%">Operator</th>
+<th style="width:35%">Description</th>
+<th style="width:30%">Example</th>
+<th style="width:10%">Try it</th>
+</tr>
+<tr>
+<td>in&nbsp;</td>
+<td>Returns True if a sequence with the specified value is present in the object</td>
+<td>x in y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_membership1">Try it »</a></td>
+</tr>
+<tr>
+<td>not in</td>
+<td>Returns True if a sequence with the specified value is not present in the 
+object</td>
+<td>x not in y</td>
+<td><a target="_blank" class="w3-btn btnsmall btnsmall" href="trypython.asp?filename=demo_oper_membership2">Try it »</a></td>
+</tr>
+</tbody></table>
+
+<hr>
+
+<h2>Python Bitwise Operators</h2>
+
+<p>Bitwise operators are used to compare (binary) numbers:</p>
+
+<table class="ws-table-all notranslate">
+<tbody><tr>
+<th style="width:10%">Operator</th>
+<th style="width:15%">Name</th>
+<th style="width:75%">Description</th>
+</tr>
+  <tr>
+<td>&amp;&nbsp;</td>
+<td>AND</td>
+<td>Sets each bit to 1 if both bits are 1</td>
+  </tr>
+  <tr>
+<td>|</td>
+<td>OR</td>
+<td>Sets each bit to 1 if one of two bits is 1</td>
+  </tr>
+  <tr>
+<td>&nbsp;^</td>
+<td>XOR</td>
+<td>Sets each bit to 1 if only one of two bits is 1</td>
+  </tr>
+<tr>
+<td>~&nbsp;</td>
+<td>NOT</td>
+<td>Inverts all the bits</td>
+</tr>
+<tr>
+<td>&lt;&lt;</td>
+<td>Zero fill left shift</td>
+<td>Shift left by pushing zeros in from the right and let the leftmost bits fall 
+off</td>
+</tr>
+<tr>
+<td>&gt;&gt;</td>
+<td>Signed right shift</td>
+<td>Shift right by pushing copies of the leftmost bit in from the left, and let 
+the rightmost bits fall off</td>
+</tr>
+</tbody></table>
+
+
+
+
 ## string formating
 
 Python uses C-style string formatting to create new, formatted strings. The "%" operator is used to format a set of variables enclosed in a "tuple" (a fixed size list), together with a format string, which contains normal text together with "argument specifiers", special symbols like "%s" and "%d".
