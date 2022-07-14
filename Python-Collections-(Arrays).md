@@ -409,3 +409,18 @@ if "model" in thisdict:
 thisdict.update({"year": 2020}) 
 
 thisdict.pop("model")
+# del thisdict["model"]
+
+# The del keyword can also delete the dictionary completely:
+
+# The popitem() method removes the last inserted item (in versions before 3.7, a random item is removed instead):
+thisdict.popitem()
+
+mydict = thisdict.copy()
+
+mydict.clear()
+
+mydict = dict(thisdict)
+
+for x, y in thisdict.items():
+  print(x, y) 
