@@ -7,6 +7,30 @@ There are four collection data types in the Python programming language:
 
 # LIST
 
+<html><body>
+<!--StartFragment--><h2>List Methods</h2>
+<p>Python has a set of built-in methods that you can use on lists.</p>
+
+
+
+Method | Description
+-- | --
+append() | Adds an element at    the end of the list
+clear() | Removes all the    elements from the list
+copy() | Returns a copy of the    list
+count() | Returns the number of    elements with the specified value
+extend() | Add the elements of a    list (or any iterable), to the end of the current list
+index() | Returns the index of    the first element with the specified value
+insert() | Adds an element at    the specified position
+pop() | Removes the element at the    specified position
+remove() | Removes the     item with the specified value
+reverse() | Reverses the order    of the list
+sort() | Sorts the list
+
+<!--EndFragment-->
+</body>
+</html>List Methods
+
 
 Examples:
 
@@ -47,7 +71,61 @@ thislist.pop()
 #The del keyword also removes the specified index:
 del thislist[0]
 
+
+'''
+The del keyword can also delete the list completely.
+del thislist 
+The clear() method empties the list.
+thislist.clear()
+
+'''
+
+
+[print(x) for x in thislist] 
+
+fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+newlist = [x for x in fruits if "a" in x]
+
+newlist = [x.upper() for x in fruits] 
+
+thislist.sort()
+
+thislist.sort(reverse = True)
+
+#Make a copy of a list with the copy() method:
+mylist = thislist.copy()
+
+#Make a copy of a list with the list() method:
+mylist = list(thislist)
+
+#Use the extend() method to add list2 at the end of list1:
+mylist.extend(lthislist)
+#also can by appedn and +
+
+
 ```
+```
+def myfunc(n):
+  return abs(n - 50)
+
+thislist = [100, 50, 65, 82, 23]
+thislist.sort(key = myfunc)
+print(thislist)
+```
+
+
+Case sensitive sorting can give an unexpected result:
+```
+thislist = ["banana", "Orange", "Kiwi", "cherry"]
+thislist.sort()
+print(thislist)
+
+thislist.sort(key = str.lower)
+print(thislist)
+```
+
+>`newlist = [expression for item in iterable if condition == True]`
+
 
 # TUPLE
 
