@@ -227,6 +227,13 @@ list1 = ["abc", 34, True, 40, "male"]
 
 
 
+Get the characters from index 2 to index 4 (llo).
+```
+txt = "Hello World"
+x = txt[2:5]
+```
+
+
 
 
 
