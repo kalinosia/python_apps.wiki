@@ -407,3 +407,5 @@ if "model" in thisdict:
   print("Yes, 'model' is one of the keys in the thisdict dictionary") 
 
 thisdict.update({"year": 2020}) 
+
+thisdict.pop("model")
