@@ -122,6 +122,7 @@ except ValueError:
 
  **del is, yield,** 
 
+[More](https://www.geeksforgeeks.org/check-string-valid-keyword-python/)
 
 # Escape Characters
 <html><body>
