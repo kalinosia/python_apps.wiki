@@ -1,4 +1,4 @@
-## data types
+# data types
 <html><body>
 <!--StartFragment-->
 
@@ -99,7 +99,7 @@ except ValueError:
 
 
 
-## Escape Characters
+# Escape Characters
 <html><body>
 <!--StartFragment-->
 <p>Other escape characters used in Python:</p>
@@ -167,7 +167,9 @@ Code | Result
 </html>
 
 
-## list vs array!
+
+
+# list vs array!
 
 **A list with strings, integers and boolean values:**
 ```
@@ -192,7 +194,7 @@ x = txt[2:5]
 
 
 
-## Basic Operators
+# Basic Operators
 
 **Examples:**
 
@@ -589,7 +591,7 @@ the rightmost bits fall off</td>
 ---
 ---
 
-## Random
+# Random
 
 ```
 import random
