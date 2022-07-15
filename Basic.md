@@ -100,55 +100,30 @@ except ValueError:
 
 # Keywords
 
- **False, elif, lambda,**
-
- **None, else, nonlocal,**
-
- **True, except, not,**
-
- **and, finally, or,**
-
- **as, for, pass,**
-
- **assert, from, raise,**
-
- **break, global, return,**
-
- **class, if, try,**
-
- **continue, import, while**
-
- **def, in, with,**
-
- **del is, yield,** 
 
 
 <html><body>
 <!--StartFragment-->
 
-and | as | assert | break
+
+
+and	|as	|[assert](https://www.geeksforgeeks.org/python-assert-keyword/)	|[break](https://www.geeksforgeeks.org/python-break-statement/)
 -- | -- | -- | --
-class | continue | def | del
-elif | else | except | False
-finally | for | from | global
-if | import | in | is
-lambda | None | nonlocal | not
-or | pass | raise | return
-True | try | while | with
-yield |  
+[class](https://www.geeksforgeeks.org/python-classes-and-objects/)	|[continue](https://www.geeksforgeeks.org/python-continue-statement/)	|def	|[del](https://www.geeksforgeeks.org/python-del-to-delete-objects/)
+elif	|else	|[except](https://www.geeksforgeeks.org/python-try-except/)	|False
+[finally](https://www.geeksforgeeks.org/finally-keyword-in-python/)	|[for](https://www.geeksforgeeks.org/python-for-loops/)	|from	|[global](https://www.geeksforgeeks.org/global-keyword-in-python/)
+if	|[import](https://www.geeksforgeeks.org/import-module-python/)	|in	|is
+[lambda](https://www.geeksforgeeks.org/python-lambda/)	|None	|nonlocal	|not
+or	|[pass](https://www.geeksforgeeks.org/python-pass-statement/)	|raise	|[return](https://www.geeksforgeeks.org/python-return-statement/)
+True	|[try](https://www.geeksforgeeks.org/python-try-except/)	|[while](https://www.geeksforgeeks.org/python-while-loop/)	|[with](https://www.geeksforgeeks.org/with-statement-in-python/)
+[yield](https://www.geeksforgeeks.org/python-yield-keyword/)
+
+
+>[More](https://www.geeksforgeeks.org/check-string-valid-keyword-python/)
 
 <!--EndFragment-->
 </body>
-</html>and	as	[assert](https://www.geeksforgeeks.org/python-assert-keyword/)	[break](https://www.geeksforgeeks.org/python-break-statement/)
-[class](https://www.geeksforgeeks.org/python-classes-and-objects/)	[continue](https://www.geeksforgeeks.org/python-continue-statement/)	def	[del](https://www.geeksforgeeks.org/python-del-to-delete-objects/)
-elif	else	[except](https://www.geeksforgeeks.org/python-try-except/)	False
-[finally](https://www.geeksforgeeks.org/finally-keyword-in-python/)	[for](https://www.geeksforgeeks.org/python-for-loops/)	from	[global](https://www.geeksforgeeks.org/global-keyword-in-python/)
-if	[import](https://www.geeksforgeeks.org/import-module-python/)	in	is
-[lambda](https://www.geeksforgeeks.org/python-lambda/)	None	nonlocal	not
-or	[pass](https://www.geeksforgeeks.org/python-pass-statement/)	raise	[return](https://www.geeksforgeeks.org/python-return-statement/)
-True	[try](https://www.geeksforgeeks.org/python-try-except/)	[while](https://www.geeksforgeeks.org/python-while-loop/)	[with](https://www.geeksforgeeks.org/with-statement-in-python/)
-[yield](https://www.geeksforgeeks.org/python-yield-keyword/)
-[More](https://www.geeksforgeeks.org/check-string-valid-keyword-python/)
+</html>
 
 # Escape Characters
 <html><body>
