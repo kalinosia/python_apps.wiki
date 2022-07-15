@@ -103,7 +103,7 @@ while i < 6:
   print("i is no longer less than 6")
 ```
 
-## do not know how many arguments
+## know how many arguments function
 
 Arbitrary Arguments, *args
 
@@ -136,3 +136,7 @@ def my_function(**kid):
 
 my_function(fname = "Tobias", lname = "Refsnes") 
 ```
+
+## print without newline
+
+`print("geeks", end =" ")`
